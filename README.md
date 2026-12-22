@@ -25,6 +25,13 @@ Ready-to-import **n8n** workflow templates that harden production AI agents and 
 
 Every workflow calls a single stateless HTTPS `POST` endpoint with `X-RapidAPI-Key` and `X-RapidAPI-Host` headers, making them trivial to copy into **Make HTTP modules** or **Zapier Webhooks**.
 
+## Ecosystem & Benchmarks
+
+- **Official MCP Registry**: `io.github.Mateidslx/mcp-ai-guardrails-server` ([Registry API](https://registry.modelcontextprotocol.io/v0/servers?search=mcp-ai-guardrails-server))
+- **Glama Listing (rated B)**: [Inspect & test tools online](https://glama.ai/mcp/servers/Mateidslx/mcp-ai-guardrails-server)
+- **Live Benchmarks (111 ms Zero-Chromium OG + 9 MCP Guardrails)**: [Read on DEV.to](https://dev.to/mateidslx/how-i-built-a-zero-chromium-dynamic-og-image-api-111-ms-9-deterministic-mcp-guardrails-for-ai-3o05)
+- **All 18 APIs (Free Tiers on RapidAPI)**: [Developer Portal](https://kai-docs.kai-apis.workers.dev) · [Interactive Catalog](https://mateidslx.github.io/kai-apis-starters/)
+
 ## License
 
 MIT
